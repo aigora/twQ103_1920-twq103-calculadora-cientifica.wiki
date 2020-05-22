@@ -120,6 +120,9 @@ En este programa las funciones se han usado para simplificar el código usando c
 * `int operacionesComplejas();`
 * `int operacionesIntegrales();`
 * `int sistemasEcuaciones();`
+   - void PideDatos(int *Dim, float Sist[][102]);
+   - void EscribeDatos(int Dim, float Sist[][102]);
+   - void ResuelveGauss(int Dim, float Sist[][102]);
 * `int ConstantesNum();`
 
 ## Ficheros
