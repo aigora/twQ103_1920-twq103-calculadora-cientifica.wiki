@@ -3,7 +3,7 @@
 
 #### Trabajo de informática 2019-2020
 #### Q103
-#### Álvaro Mita Chungara	
+#### Álvaro Mita Chungara 54093	
 #### Ignacio Vegas García 54253
 
 ## ¿Qué es?
