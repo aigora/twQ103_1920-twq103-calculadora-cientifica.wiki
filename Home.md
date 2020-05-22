@@ -21,7 +21,7 @@ En operaciones básicas se pueden llegar a realizar diversas operaciones. Las op
 * Desviación
 * Ecuación de segundo grado
 
-![](C:\Users\usuario\Documents\Carrera\PRIMERA\Informática\Trabajo\Pantallazos\OpBasicas)
+![](https://github.com/aigora/twQ103_1920-twq103-calculadora-cientifica/blob/master/Images/OpBasicas.PNG)
 
 
 ### Operaciones con Vectores
@@ -33,7 +33,8 @@ Se piden dimensiones de los vectores y su contenido y luego se ofrecen las opcio
 * Ángulo
 * Módulo
 
-![](C:\Users\usuario\Documents\Carrera\PRIMERA\Informática\Trabajo\Pantallazos\OpVectores)
+![](https://github.com/aigora/twQ103_1920-twq103-calculadora-cientifica/blob/master/Images/OpVectores.PNG)
+
 
 ### Operaciones con Números Complejos
 * Sumar 
@@ -43,7 +44,8 @@ Se piden dimensiones de los vectores y su contenido y luego se ofrecen las opcio
 * Paso de ejes cartesianos a coordenadas polares
 * Paso de coordenadas polares a ejes cartesianos 
 
-![](C:\Users\usuario\Documents\Carrera\PRIMERA\Informática\Trabajo\Pantallazos\OpComplejos)
+![](https://github.com/aigora/twQ103_1920-twq103-calculadora-cientifica/blob/master/Images/OpComplejos.PNG)
+
 
 ### Operaciones con matrices
 Esta función pide los datos sobre las matrices y comprueba si las dimensiones son compatibles para la operación que luego se elige. Las opciones son estas:
@@ -51,7 +53,8 @@ Esta función pide los datos sobre las matrices y comprueba si las dimensiones s
 * Restar
 * Multiplicar
 
-![](C:\Users\usuario\Documents\Carrera\PRIMERA\Informática\Trabajo\Pantallazos\OpMatrices)
+![](https://github.com/aigora/twQ103_1920-twq103-calculadora-cientifica/blob/master/Images/OpMatrices.PNG)
+
 	
 ### Tabla periódica
 Una vez seleccionada esta opción el usuario tiene tres opciones:
@@ -65,7 +68,7 @@ Una vez seleccionada esta opción el usuario tiene tres opciones:
 * Por símbolo
 Al buscar un elemento el programa se mete en el fichero y compara o número o cadena de caracteres y da información sobre ese elemento o un mensaje informativo en función de si encuentra o no el elemento en el fichero.
 
-![](C:\Users\usuario\Documents\Carrera\PRIMERA\Informática\Trabajo\Pantallazos\TablaPeriodica)
+![](https://github.com/aigora/twQ103_1920-twq103-calculadora-cientifica/blob/master/Images/TablaPeriodica.PNG)
 
 ### Constantes Numéricas
 Hay dos opciones:
@@ -73,7 +76,8 @@ Hay dos opciones:
 * Mostrar
 Como en la tabla periódica se registran números muy usados y reconocidos como números constantes  en un fichero (Ej: Pi, numero de Avogadro, numero de Euler…).
 
-![](C:\Users\usuario\Documents\Carrera\PRIMERA\Informática\Trabajo\Pantallazos\CtesNum)
+![](https://github.com/aigora/twQ103_1920-twq103-calculadora-cientifica/blob/master/Images/CtesNum.PNG)
+
 
 ### Integrales
 Se define primero el intervalo donde va a realizar la integral y luego se pide al usuario el tipo de función que quiere integrar.
@@ -81,7 +85,8 @@ Se define primero el intervalo donde va a realizar la integral y luego se pide a
 ### Sistemas de ecuaciones
 Se pide al usuario los datos en forma de matriz y tras introducir los datos se da la opción de mostrar los datos o resolver por _Gauss_.
 
-![](C:\Users\usuario\Documents\Carrera\PRIMERA\Informática\Trabajo\Pantallazos\SistEc)
+![](https://github.com/aigora/twQ103_1920-twq103-calculadora-cientifica/blob/master/Images/SistEc.PNG)
+
 
 ## Guía
 
@@ -96,7 +101,7 @@ Se comienza el programa en el menú donde existen 8 opciones:
 * Sistemas de Ecuaciones
 * Apagar Sistema
 
-![](C:\Users\usuario\Documents\Carrera\PRIMERA\Informática\Trabajo\Pantallazos\Menu)
+![](https://github.com/aigora/twQ103_1920-twq103-calculadora-cientifica/blob/master/Images/Menu.PNG)
 
 Se elige una de las opciones. En cada opción se pregunta si ha elegido bien la opción:
 1.-Si  
