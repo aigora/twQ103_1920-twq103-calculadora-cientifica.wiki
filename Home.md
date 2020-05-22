@@ -141,4 +141,5 @@ Nombre	Número
 
 ## Bibliografía
 * http://cypascal.blogspot.com/2013/05/metodo-de-resolucion-de-ecuaciones-en-c.html
+* Diego Rodriguez-Losada Gonzalez, Javier Muñoz Cano, Cecilia Garcia Cena. (2008). Libro: Introduccion a la programacion en C
 
